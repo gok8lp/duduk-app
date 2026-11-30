@@ -1,0 +1,1763 @@
+{
+ "generatedAt": "2026-11-11",
+ "season": "2026-2027",
+ "tbfSeasonId": 174,
+ "method": "assignr league = \"<taban> <sev>\"; groupName başındaki \"Grup \" atılır; TBF grup adı = \"<taban> <sev> LİGİ <harf> GRUBU\" (U ile yaş arasında boşluk farkları normalize edilir). Tek gruplu liglerde TBF adında harf yoktur.",
+ "entries": [
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "BÜYÜK ERKEK A",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 13,
+    "ankarabasket-home": 6,
+    "season-teams": 14
+   },
+   "teamCountSeasonTeams": 14,
+   "tbfActivityId": 22320,
+   "tbfLeagueName": "Ankara Büyük Erkekler",
+   "sev": "A",
+   "tbfGroupName": "ANKARA BÜYÜK ERKEKLER A LİGİ",
+   "tbfTeamCount": 14,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22320",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22320",
+   "status": "eslesti",
+   "note": "TBF tarafında tek grup; grup harfi TBF adında yok."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "BÜYÜK KADIN",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "season-teams": 11
+   },
+   "teamCountSeasonTeams": 11,
+   "tbfActivityId": 22321,
+   "tbfLeagueName": "Ankara Büyük Kadınlar",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22321",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme). TBF 22321: 55 maçın tamamı statü 19 (tarih atanmamış), puan tablosu boş."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK A",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 9,
+    "ankarabasket-home": 3,
+    "season-teams": 9
+   },
+   "teamCountSeasonTeams": 9,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "A",
+   "tbfGroupName": "U 14 ERKEK A LİGİ A GRUBU",
+   "tbfTeamCount": 9,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK A",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 9,
+    "ankarabasket-home": 3,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "A",
+   "tbfGroupName": "U 14 ERKEK A LİGİ B GRUBU",
+   "tbfTeamCount": 9,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=8, TBF=9"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 1,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ A GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 1,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ B GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=6, TBF=7"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 3,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ C GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=6, TBF=7"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 3,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ D GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=6, TBF=7"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "E"
+   ],
+   "groupLetter": "E",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 2,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ E GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=7, TBF=6"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "F"
+   ],
+   "groupLetter": "F",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 3,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ F GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "G"
+   ],
+   "groupLetter": "G",
+   "seenIn": {
+    "assignr": 3,
+    "ankarabasket-home": 3,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ G GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK B",
+   "assignrGroupNameVariants": [
+    "H"
+   ],
+   "groupLetter": "H",
+   "seenIn": {
+    "assignr": 3,
+    "ankarabasket-home": 3,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 14 ERKEK B LİGİ H GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ A GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ B GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ C GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "assignr": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ D GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "E"
+   ],
+   "groupLetter": "E",
+   "seenIn": {
+    "assignr": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ E GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "F"
+   ],
+   "groupLetter": "F",
+   "seenIn": {
+    "assignr": 5,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ F GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "G"
+   ],
+   "groupLetter": "G",
+   "seenIn": {
+    "assignr": 6,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ G GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "H"
+   ],
+   "groupLetter": "H",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ H GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "I"
+   ],
+   "groupLetter": "I",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ I GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "J"
+   ],
+   "groupLetter": "J",
+   "seenIn": {
+    "assignr": 6,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ J GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "K"
+   ],
+   "groupLetter": "K",
+   "seenIn": {
+    "assignr": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ K GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 ERKEK C",
+   "assignrGroupNameVariants": [
+    "L"
+   ],
+   "groupLetter": "L",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22328,
+   "tbfLeagueName": "Ankara U14 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 14 ERKEK C LİGİ L GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22328&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22328",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 KIZ A",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 9,
+    "ankarabasket-home": 5,
+    "season-teams": 9
+   },
+   "teamCountSeasonTeams": 9,
+   "tbfActivityId": 22329,
+   "tbfLeagueName": "Ankara U14 Kızlar",
+   "sev": "A",
+   "tbfGroupName": "U 14 KIZ A LİGİ GRUBU",
+   "tbfTeamCount": 9,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22329&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22329",
+   "status": "eslesti",
+   "note": "TBF tarafında tek grup; grup harfi TBF adında yok."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 KIZ B",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 1,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22329,
+   "tbfLeagueName": "Ankara U14 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 14 KIZ B LİGİ A GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22329&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22329",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 KIZ B",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22329,
+   "tbfLeagueName": "Ankara U14 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 14 KIZ B LİGİ B GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22329&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22329",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 KIZ B",
+   "assignrGroupNameVariants": [
+    "C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "season-teams": 5
+   },
+   "teamCountSeasonTeams": 5,
+   "tbfActivityId": 22329,
+   "tbfLeagueName": "Ankara U14 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 14 KIZ B LİGİ C GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22329&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22329",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=5, TBF=6"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 14 KIZ B",
+   "assignrGroupNameVariants": [
+    "D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22329,
+   "tbfLeagueName": "Ankara U14 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 14 KIZ B LİGİ D GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22329&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22329",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK A",
+   "assignrGroupNameVariants": [
+    "A",
+    "Grup A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 15,
+    "ankarabasket-home": 9,
+    "season-teams": 10
+   },
+   "teamCountSeasonTeams": 10,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "A",
+   "tbfGroupName": "U 16 ERKEK A LİGİ A GRUBU",
+   "tbfTeamCount": 10,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK A",
+   "assignrGroupNameVariants": [
+    "B",
+    "Grup B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 15,
+    "ankarabasket-home": 10,
+    "season-teams": 9
+   },
+   "teamCountSeasonTeams": 9,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "A",
+   "tbfGroupName": "U 16 ERKEK A LİGİ B GRUBU",
+   "tbfTeamCount": 10,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=9, TBF=10"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "A",
+    "Grup A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 1,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ A GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "season-teams": 5
+   },
+   "teamCountSeasonTeams": 5,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ B GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=5, TBF=6"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ C GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ D GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "E"
+   ],
+   "groupLetter": "E",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ E GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "F"
+   ],
+   "groupLetter": "F",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ F GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "G"
+   ],
+   "groupLetter": "G",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ G GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK B",
+   "assignrGroupNameVariants": [
+    "H"
+   ],
+   "groupLetter": "H",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 16 ERKEK B LİGİ H GRUBU",
+   "tbfTeamCount": 5,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=4, TBF=5"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK C",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 3,
+    "season-teams": 9
+   },
+   "teamCountSeasonTeams": 9,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 16 ERKEK C LİGİ A GRUBU",
+   "tbfTeamCount": 9,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK C",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 16 ERKEK C LİGİ B GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=7, TBF=8"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK C",
+   "assignrGroupNameVariants": [
+    "C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 16 ERKEK C LİGİ C GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=7, TBF=8"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK C",
+   "assignrGroupNameVariants": [
+    "D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 16 ERKEK C LİGİ D GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK C",
+   "assignrGroupNameVariants": [
+    "E"
+   ],
+   "groupLetter": "E",
+   "seenIn": {
+    "assignr": 6,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 16 ERKEK C LİGİ E GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=6, TBF=8"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK C",
+   "assignrGroupNameVariants": [
+    "F"
+   ],
+   "groupLetter": "F",
+   "seenIn": {
+    "assignr": 5,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22330,
+   "tbfLeagueName": "Ankara U16 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 16 ERKEK C LİGİ F GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22330&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22330",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=7, TBF=8"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK ÖN ELEME",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "season-teams": 5
+   },
+   "teamCountSeasonTeams": 5,
+   "tbfActivityId": 23542,
+   "tbfLeagueName": "Ankara U16 Erkekler Seri A Ön Eleme",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=23542",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme)."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 ERKEK ÖN ELEME",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 23542,
+   "tbfLeagueName": "Ankara U16 Erkekler Seri A Ön Eleme",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=23542",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme)."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 KIZ",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22331,
+   "tbfLeagueName": "Ankara U16 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 16 KIZ B LİGİ A GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22331&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22331",
+   "status": "eslesti",
+   "note": "assignr/ankarabasket season-teams adı 'U 16 KIZ' (sev harfi yok); TBF'de 'U 16 KIZ B LİGİ'. assignr recent-weeks içinde bu ligden maç görülmedi; eşleme takım sayısı/grup harfi tutarlılığına dayalı ÇIKARIM."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 KIZ",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22331,
+   "tbfLeagueName": "Ankara U16 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 16 KIZ B LİGİ B GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22331&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22331",
+   "status": "eslesti",
+   "note": "assignr/ankarabasket season-teams adı 'U 16 KIZ' (sev harfi yok); TBF'de 'U 16 KIZ B LİGİ'. assignr recent-weeks içinde bu ligden maç görülmedi; eşleme takım sayısı/grup harfi tutarlılığına dayalı ÇIKARIM."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 KIZ",
+   "assignrGroupNameVariants": [
+    "C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22331,
+   "tbfLeagueName": "Ankara U16 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U 16 KIZ B LİGİ C GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22331&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22331",
+   "status": "eslesti",
+   "note": "assignr/ankarabasket season-teams adı 'U 16 KIZ' (sev harfi yok); TBF'de 'U 16 KIZ B LİGİ'. assignr recent-weeks içinde bu ligden maç görülmedi; eşleme takım sayısı/grup harfi tutarlılığına dayalı ÇIKARIM."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 16 KIZ A",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 14,
+    "ankarabasket-home": 9,
+    "season-teams": 9
+   },
+   "teamCountSeasonTeams": 9,
+   "tbfActivityId": 22331,
+   "tbfLeagueName": "Ankara U16 Kızlar",
+   "sev": "A",
+   "tbfGroupName": "U16 KIZ A",
+   "tbfTeamCount": 9,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22331&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22331",
+   "status": "eslesti",
+   "note": "TBF tarafında tek grup; grup harfi TBF adında yok."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK A",
+   "assignrGroupNameVariants": [
+    "A",
+    "Grup A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 14,
+    "ankarabasket-home": 8,
+    "season-teams": 13
+   },
+   "teamCountSeasonTeams": 13,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "A",
+   "tbfGroupName": "U 18 ERKEK A LİGİ A GRUBU",
+   "tbfTeamCount": 14,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=13, TBF=14"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK B",
+   "assignrGroupNameVariants": [
+    "A",
+    "Grup A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 4,
+    "ankarabasket-home": 1,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 18 ERKEK B LİGİ A GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK B",
+   "assignrGroupNameVariants": [
+    "B",
+    "Grup B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 4,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 18 ERKEK B LİGİ B GRUBU",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": "Takım sayısı farkı: season-teams=6, TBF=8"
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK B",
+   "assignrGroupNameVariants": [
+    "C",
+    "Grup C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "assignr": 3,
+    "ankarabasket-home": 1,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 18 ERKEK B LİGİ C GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK B",
+   "assignrGroupNameVariants": [
+    "D",
+    "Grup D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "assignr": 2,
+    "ankarabasket-home": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "B",
+   "tbfGroupName": "U 18 ERKEK B LİGİ D GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK C",
+   "assignrGroupNameVariants": [
+    "A",
+    "Grup A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 3,
+    "ankarabasket-home": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 18 ERKEK C LİGİ A GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK C",
+   "assignrGroupNameVariants": [
+    "B",
+    "Grup B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "assignr": 7,
+    "ankarabasket-home": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 18 ERKEK C LİGİ B GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK C",
+   "assignrGroupNameVariants": [
+    "C",
+    "Grup C"
+   ],
+   "groupLetter": "C",
+   "seenIn": {
+    "assignr": 3,
+    "ankarabasket-home": 3,
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 18 ERKEK C LİGİ C GRUBU",
+   "tbfTeamCount": 7,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK C",
+   "assignrGroupNameVariants": [
+    "D",
+    "Grup D"
+   ],
+   "groupLetter": "D",
+   "seenIn": {
+    "assignr": 3,
+    "ankarabasket-home": 2,
+    "season-teams": 6
+   },
+   "teamCountSeasonTeams": 6,
+   "tbfActivityId": 22332,
+   "tbfLeagueName": "Ankara U18 Erkekler",
+   "sev": "C",
+   "tbfGroupName": "U 18 ERKEK C LİGİ D GRUBU",
+   "tbfTeamCount": 6,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22332&sev=C",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22332",
+   "status": "eslesti",
+   "note": null
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK ÖN ELEME",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "season-teams": 5
+   },
+   "teamCountSeasonTeams": 5,
+   "tbfActivityId": 23543,
+   "tbfLeagueName": "Ankara U18 Erkekler Seri A Ön Eleme",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=23543",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme)."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 ERKEK ÖN ELEME",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "season-teams": 4
+   },
+   "teamCountSeasonTeams": 4,
+   "tbfActivityId": 23543,
+   "tbfLeagueName": "Ankara U18 Erkekler Seri A Ön Eleme",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=23543",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme)."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 KIZ A",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 9,
+    "ankarabasket-home": 4,
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22333,
+   "tbfLeagueName": "Ankara U18 Kızlar",
+   "sev": "A",
+   "tbfGroupName": "U18 KIZ A LİGİ",
+   "tbfTeamCount": 8,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22333&sev=A",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22333",
+   "status": "eslesti",
+   "note": "TBF tarafında tek grup; grup harfi TBF adında yok."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 18 KIZ B",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "assignr": 5,
+    "season-teams": 11
+   },
+   "teamCountSeasonTeams": 11,
+   "tbfActivityId": 22333,
+   "tbfLeagueName": "Ankara U18 Kızlar",
+   "sev": "B",
+   "tbfGroupName": "U18 KIZ B LİGİ",
+   "tbfTeamCount": 11,
+   "ankarabasketStandingsUrl": "https://www.ankarabasket.org.tr/puan-durumlari?lig=22333&sev=B",
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22333",
+   "status": "eslesti",
+   "note": "TBF tarafında tek grup; grup harfi TBF adında yok."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 21 ERKEK",
+   "assignrGroupNameVariants": [
+    "A"
+   ],
+   "groupLetter": "A",
+   "seenIn": {
+    "season-teams": 8
+   },
+   "teamCountSeasonTeams": 8,
+   "tbfActivityId": 22336,
+   "tbfLeagueName": "Ankara Ümit Erkekler",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22336",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme). TBF'de iki aday: 22334 'Ankara U21 Erkekler' (maç yok) ve 22336 'Ankara Ümit Erkekler' (56 maç, mac-header leagueName 'U 21 ERKEK A GRUBU'). 22336 seçildi; puan tablosu boş döndü."
+  },
+  {
+   "matchType": "BÖLGE",
+   "assignrLeague": "U 21 ERKEK",
+   "assignrGroupNameVariants": [
+    "B"
+   ],
+   "groupLetter": "B",
+   "seenIn": {
+    "season-teams": 7
+   },
+   "teamCountSeasonTeams": 7,
+   "tbfActivityId": 22336,
+   "tbfLeagueName": "Ankara Ümit Erkekler",
+   "sev": null,
+   "tbfGroupName": null,
+   "tbfTeamCount": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": "https://miniappapi.tbf.org.tr/webapi-service/api/League/get-standings-table?leagueId=22336",
+   "status": "kismi",
+   "note": "TBF faaliyet id eşleşti ama TBF puan tablosunda bu grup yok (tablo boş veya lig maçları henüz başlamamış/ön eleme). TBF'de iki aday: 22334 'Ankara U21 Erkekler' (maç yok) ve 22336 'Ankara Ümit Erkekler' (56 maç, mac-header leagueName 'U 21 ERKEK A GRUBU'). 22336 seçildi; puan tablosu boş döndü."
+  },
+  {
+   "matchType": "AA",
+   "assignrLeague": "AA",
+   "assignrGroupNameVariants": [
+    "AA"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 8
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Anadolu Ajansı Turnuvası (çıkarım); fikstür Google Sheet, skor kaynağı yok."
+  },
+  {
+   "matchType": "ABL",
+   "assignrLeague": "ABL",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 2
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "SkorAltyapı Ankara Basketbol Ligi (özel turnuva); fikstür Google Sheet, skor kaynağı bulunamadı."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U10 ELİT",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 2
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U10 PREMİUM",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 4
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U10 SÜPER",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 1
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U11 ELİT",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 1
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U11 PREMİUM",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 6
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U11 SÜPER",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 2
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U12 ELİT",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 1
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U12 PREMIUM",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 4
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "AGL",
+   "assignrLeague": "U12 SÜPER",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 1
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "Pizza Bulls Ankara Gelişim Ligi (özel turnuva); puan durumu/skor kaynağı bulunamadı. TBF 22322-22327 (U10-U12) faaliyetleri boş."
+  },
+  {
+   "matchType": "OKUL",
+   "assignrLeague": "GENÇ ERKEKLER A",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 11
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "MEB okul sporları; TBF/ankarabasket puan durumu yok. Fikstür: ankarabasket fixture-bulletins (OneDrive klasörü)."
+  },
+  {
+   "matchType": "OKUL",
+   "assignrLeague": "GENÇ KIZLAR A",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 9
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "MEB okul sporları; TBF/ankarabasket puan durumu yok. Fikstür: ankarabasket fixture-bulletins (OneDrive klasörü)."
+  },
+  {
+   "matchType": "OKUL",
+   "assignrLeague": "YILDIZ ERKEKLER",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 8
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "MEB okul sporları; TBF/ankarabasket puan durumu yok. Fikstür: ankarabasket fixture-bulletins (OneDrive klasörü)."
+  },
+  {
+   "matchType": "OKUL",
+   "assignrLeague": "YILDIZ KIZLAR",
+   "assignrGroupNameVariants": [
+    "-"
+   ],
+   "groupLetter": null,
+   "seenIn": {
+    "assignr": 3
+   },
+   "tbfActivityId": null,
+   "tbfLeagueName": null,
+   "sev": null,
+   "tbfGroupName": null,
+   "ankarabasketStandingsUrl": null,
+   "tbfStandingsApi": null,
+   "status": "eslesmedi",
+   "note": "MEB okul sporları; TBF/ankarabasket puan durumu yok. Fikstür: ankarabasket fixture-bulletins (OneDrive klasörü)."
+  }
+ ],
+ "tbfGroupsWithoutAssignrCounterpart": []
+}

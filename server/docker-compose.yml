@@ -1,0 +1,15 @@
+services:
+  duduk-server:
+    build: .
+    container_name: duduk-server
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18420:18420"
+    environment:
+      - DUDUK_DATA_DIR=/data
+      - DUDUK_PORT=18420
+      - DUDUK_REFEREE=AHMET GÖKALP GÖKSU
+      - DUDUK_REFEREE_ALIASES=AHMET GÖKALP AKSU
+      - DUDUK_POLL_SECONDS=1800
+    volumes:
+      - ./data:/data

@@ -1,0 +1,4 @@
+services:
+  duduk-server:
+    environment:
+      DUDUK_POLL_SECONDS: "1800"

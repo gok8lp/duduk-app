@@ -1,0 +1,24 @@
+# Yerel ortam / sırlar
+local.properties
+*.jks
+*.keystore
+keystore.properties
+*.p12
+# Derleme çıktıları
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+*.ap_
+captures/
+.cxx/
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+server/data/

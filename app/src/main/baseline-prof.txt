@@ -1,0 +1,6 @@
+# Düdük elle yazılmış başlangıç (baseline) profili.
+# Emülatörde Macrobenchmark ile üretilmiş profil yerine, küçük uygulama olduğu için tüm uygulama
+# kodu "sıcak + başlangıç + açılış sonrası" işaretlenir; androidx.profileinstaller ilk açılışta
+# ART'a AOT derletir. Compose/AndroidX kitaplıklarının kendi profilleri AGP tarafından birleştirilir.
+HSPLcom/flugel/duduk/**;->**(**)**
+Lcom/flugel/duduk/**;
