@@ -1,11 +1,14 @@
 # Düdük
 
+> **Status: archived — no longer maintained.** (2026-12-19)
+> Proje rafa kaldırıldı; geliştirme ve sunucu desteği yok. Kod olduğu gibi bırakıldı.
+
 **Ankara'daki basketbol hakemleri için atama, fikstür, puan durumu ve ücret takibi yapan Android uygulaması.**
 *An Android app for basketball referees in Ankara: assignments, fixtures, standings and match fees in one place.*
 
 Ankara'da bir hakemin görev bilgisi üç ayrı sistemde duruyor: atamalar assignr'da, fikstür ve skorlar ankarabasket.org.tr'de, resmî puan durumu TBF'de. Bu sistemlerin hiçbiri aynı maç numarasını kullanmıyor. Düdük üçünü birleştirir. Hakem adını bir kez girersin; uygulama senin maçlarını bulur, skorları ve puan durumunu yanına koyar, sezon boyunca kaç maça çıktığını ve ne kadar kazandığını hesaplar.
 
-Ben TBF lisanslı bir hakemim; uygulamayı önce kendi ihtiyacım için yazdım.
+Ben TBF lisanslı bir hakemim; uygulamayı önce kendi ihtiyacım için tasarladım. Kod AI kodlama ajanlarıyla (Claude Code, Codex, Gemini) yazıldı; tasarımı, testi ve günlük kullanımı bana ait.
 
 ## Özellikler
 
